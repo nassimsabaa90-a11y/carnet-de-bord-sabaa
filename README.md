@@ -16,7 +16,7 @@
 
 ## Relevé d'observation : `docker/compose`
 
-- **Date du relevé :** [Date d'aujourd'hui, ex. JJ/MM/AAAA]
+- **Date du relevé :** [06/12/2027]
 - **Dernière version (Release) :** [Numéro de version, ex. vX.X.X] — publiée le [Date exacte de la release]
 - **Dernier commit :** [Date exacte du dernier commit]
 - **Licence :** Apache-2.0
