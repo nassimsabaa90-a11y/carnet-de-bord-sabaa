@@ -17,7 +17,7 @@
 ## Relevé d'observation : `docker/compose`
 
 - **Date du relevé :** [06/12/2027]
-- **Dernière version (Release) :** [Numéro de version, ex. vX.X.X] — publiée le [Date exacte de la release]
-- **Dernier commit :** [Date exacte du dernier commit]
+- **Dernière version (Release) :** [v5.8.1] — publiée [ last week]
+- **Dernier commit :** [3/12/2026]
 - **Licence :** Apache-2.0
-- **Contributeurs :** [Nombre affiché, ex. XXX contributeurs] (principaux : [ex. pseudo1, pseudo2, pseudo3])
+- **Contributeurs :** [282] (principaux : [ex. pseudo1, pseudo2, pseudo3])
